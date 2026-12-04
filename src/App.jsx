@@ -104,7 +104,7 @@ function App() {
         <StatCard
           label="🎯 Today's tasks"
           value={todayTotal}
-          hint="due today"
+          hint="done today"
           tone="soft"
         />
 
